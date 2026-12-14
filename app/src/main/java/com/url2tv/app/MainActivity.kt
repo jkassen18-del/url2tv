@@ -116,7 +116,7 @@ class MainActivity : Activity() {
             isFocusable = false
         }
         pointerHint = TextView(this).apply {
-            text = "POINTER MODE  •  MENU to return to D-pad"
+            text = "POINTER MODE  •  MENU/INFO to return to D-pad"
             textSize = 14f
             setTextColor(android.graphics.Color.WHITE)
             setBackgroundColor(0xCC202124.toInt())
